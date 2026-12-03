@@ -12,7 +12,7 @@ const CentresPage = () => {
   useEffect(() => {
     const fetchCentres = async () => {
       try {
-        const { data } = await axios.get(`${import.meta.env.VITE_API_URL}/centres`);
+        const { data } = await axios.get(`${import.meta.env.VITE_API_URL}/api/centres`);
         setCentres(data);
       } catch (error) {
         console.error('Failed to fetch centres', error);

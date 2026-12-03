@@ -6,7 +6,7 @@ import {
   PieChart, Pie, Cell, Legend
 } from 'recharts';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const COLORS = ['#16a34a', '#f59e0b', '#ef4444', '#3b82f6'];

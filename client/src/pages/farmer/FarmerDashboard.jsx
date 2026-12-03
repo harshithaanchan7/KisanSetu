@@ -9,7 +9,7 @@ import {
   MapPin, Ticket, Edit3, Save, X, Map, Droplets, Mountain, ShieldCheck, History
 } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const RecommendationBadge = ({ rec, t }) => {

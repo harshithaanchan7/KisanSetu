@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Users, CheckCircle, Clock, AlertTriangle, XCircle, Loader, CreditCard, DollarSign, Check, X } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const STATUS_ACTIONS = {

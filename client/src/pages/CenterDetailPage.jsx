@@ -15,7 +15,7 @@ const CenterDetailPage = () => {
   useEffect(() => {
     const fetch = async () => {
       try {
-        const { data } = await axios.get(`${import.meta.env.VITE_API_URL}/centres/${id}`);
+        const { data } = await axios.get(`${import.meta.env.VITE_API_URL}/api/centres/${id}`);
         setCenter(data);
       } catch (err) {
         console.error(err);

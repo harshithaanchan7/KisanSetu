@@ -6,7 +6,7 @@ import { useLanguage } from '../../context/LanguageContext';
 import { History, Leaf, MapPin, IndianRupee, Clock, CheckCircle, Search, Calendar, ChevronDown, ChevronUp } from 'lucide-react';
 import dayjs from 'dayjs';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const FarmerHistory = () => {

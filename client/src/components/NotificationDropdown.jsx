@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Bell, CheckCircle2, Clock, Info, CreditCard, AlertCircle, Check, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const NotificationDropdown = () => {

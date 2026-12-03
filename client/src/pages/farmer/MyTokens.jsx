@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Clock, MapPin, Leaf, CheckCircle } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 
-const API = import.meta.env.VITE_API_URL;
+const API = `${import.meta.env.VITE_API_URL}/api`;
 const getAuthHeader = () => ({ Authorization: `Bearer ${localStorage.getItem('token')}` });
 
 const statusColors = {
